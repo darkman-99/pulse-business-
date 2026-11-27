@@ -1,0 +1,6 @@
+{
+  "name": "Pulse",
+  "description": "A lightweight product landing page for Pulse — ship faster workflows without the clutter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
